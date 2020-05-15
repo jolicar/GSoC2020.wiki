@@ -1,0 +1,102 @@
+# Project
+## Basic info
+**Title:** New rules for the Topology Framework in gvSIG Desktop
+
+**Software:** gvSIG Desktop
+
+**Student:** José Olivas Carriquí
+
+**Mentors:** N/D
+
+**OSGeo Wiki:** N/D
+
+## Brief description 
+My project seeks to improve the topology motor of gvSIG Desktop. Also I would like to correct some topology rules and implant three new rules.
+
+The topology rules that I want modify are TopologyRuleMustBeProperlyInsidePolygonsPoint and TopologyRuleContainsPointPolygon. The new rules to create are TopologyRuleContainsOnePointPolygon, TopologyRuleMustCoverEachOtherPolygon and UDR (TopologyRuleUserDefinedRule).
+
+I have to do code implementation, create or update the documentation and create a test plan too.
+
+## State of software BEFORE GSoC
+gvSIG desktop software has some topology rules but after studying these in my internship at gvSIG Association that I have already completed I detected some errors and important absence of useful topology rules for the users.
+
+## The addition that your project will bring to the software
+My project debug errors and create new functions on the topology tool of gvSIG Desktop. This work will make the software more strong and competitive.
+
+## gvSIG Topology Framework
+
+# Timeline
+## Community Bonding,  *May 04, 2020 - May 31, 2020*
+## Coding time,  *June 01, 2020 – August 24, 2020*
+### *Week 1, June 01, 2020 – June 07, 2020*
+#### TopologyRuleMustBeProperlyInsidePolygonsPoint (1/2) 
+* Rule and actions documentation.
+* Create test plan.
+* Weekly report.
+
+### *Week 2, June 08, 2020 – June 14, 2020*
+#### TopologyRuleMustBeProperlyInsidePolygonsPoint (2/2)
+* Code implementation.
+* Test and debug the code.
+* Weekly report.
+
+### *Week 3, June 15, 2020 – June 21, 2020*
+#### TopologyRuleContainsPointPolygon (1/2)
+* Rule and actions documentation.
+* Create test plan.
+* Weekly report.
+
+### *Week 4, June 22, 2020 – June 28, 2020*
+#### TopologyRuleContainsPointPolygon (2/2)
+* Code implementation.
+* Create CreateFeature action.
+* Test and debug the code.
+* Weekly report.
+
+### *Week 5, June 29, 2020 – July 05, 2020*
+#### TopologyRuleContainsOnePointPolygon (1/2)
+* Rule and actions documentation.
+* Create test plan.
+* Weekly report.
+
+### *Week 6, July 06, 2020 – July 12, 2020*
+#### TopologyRuleContainsOnePointPolygon (2/2)
+* Code implementation.
+* Create CreateFeature and DeleteFeature actions.
+* Test and debug the code.
+* Weekly report.
+
+### *Week 7, July 13, 2020 – July 19, 2020*
+#### UDR (TopologyRuleUserDefinedRule) (1/4)
+* Rule and actions documentation.
+* Create test plan.
+* Weekly report.
+
+### *Week 8, July 20, 2020 – July 26, 2020*
+#### UDR (TopologyRuleUserDefinedRule) (2/4)
+* Changes in topology core of gvSIG Desktop. Add new methods; CreateRuleParameters, SetParameters and GetParameters and modify class; TopologyRuleFactory, TopologyRule and CreateRuleDialog.
+* Weekly report.
+
+### *Week 9, July 27, 2020 – August 02, 2020*
+#### UDR (TopologyRuleUserDefinedRule) (3/4)
+* Code implementation.
+* Weekly report.
+
+### *Week 10, August 03, 2020 – August 09, 2020*
+#### UDR (TopologyRuleUserDefinedRule) (4/4)
+* Create DeleteFeature action.
+* Test and debug the code.
+* Weekly report.
+
+### *Week 11, August 10, 2020 – August 16, 2020*
+#### TopologyRuleMustCoverEachOtherPolygon (1/2)
+* Rule and actions documentation.
+* Create test plan.
+* Weekly report.
+
+### *Week 12, August 17, 2020 – August 23, 2020*
+#### TopologyRuleMustCoverEachOtherPolygon (2/2)
+* Code implementation.
+* Create CreateFeature and DeleteFeature actions.
+* Test and debug the code.
+* Weekly report.
