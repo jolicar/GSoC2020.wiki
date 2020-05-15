@@ -25,6 +25,13 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 
 ## gvSIG Topology Framework
 
+### Topology Rules to develop
+* TopologyRuleMustBeProperlyInsidePolygonsPoint
+* TopologyRuleContainsPointPolygon
+* TopologyRuleContainsOnePointPolygon
+* TopologyRuleMustCoverEachOtherPolygon
+* UDR (TopologyRuleUserDefinedRule)
+
 # Timeline
 
 ## Community Bonding,  *May 04, 2020 - May 31, 2020*
