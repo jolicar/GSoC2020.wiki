@@ -4,7 +4,7 @@
 
 **Software:** gvSIG Desktop
 
-**Student:** José Olivas Carriquí
+**Student:** [José Olivas Carriquí]()
 
 **Mentors:** N/D
 
