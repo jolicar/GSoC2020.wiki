@@ -4,7 +4,7 @@
 
 **Software:** gvSIG Desktop
 
-**Student:** [José Olivas Carriquí]()
+**Student:** [José Olivas Carriquí](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-Student)
 
 **Mentors:** N/D
 
