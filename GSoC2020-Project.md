@@ -1,6 +1,6 @@
 # Project Index
-1 [Project Information](#project-information)
-  1.1 [Basic info](#basic-info)
+1. [Project Information](#project-information)
+  1.1. [Basic info](#basic-info)
   * [Brief description](#brief-description)
   * [State of software BEFORE GSoC](#state-of-software-before-gsoc)
   * [The addition that your project will bring to the software](#the-addition-that-your-project-will-bring-to-the-software)
@@ -22,9 +22,9 @@
     + [*Week 11, August 10, 2020 – August 16, 2020*](#week-11-august-10-2020--august-16-2020)
     + [*Week 12, August 17, 2020 – August 23, 2020*](#week-12-august-17-2020--august-23-2020)
 
-# Project Information
+# 1. Project Information
 
-## Basic info
+## 1.1. Basic info
 **Title:** [New rules for the Topology Framework in gvSIG Desktop](https://summerofcode.withgoogle.com/projects/#6740612038000640)
 
 **Software:** gvSIG Desktop
