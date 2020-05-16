@@ -13,13 +13,13 @@
 
 ** Land Surveying Engineering**
 
-** 
+** Degree in Geomatics Engineering and Land Surveying**
 
 ** Master's degree in Geomatics Engineering and Geoinformation**
 
 ## Programming and GIS
 
-**Computing experience:**  I usually use Windows but I have worked in Ubuntu. My main programming language is Python and currently starting with Java and Jython. I also have knowledge in SQL databases such as PostgreSQL and PostGIS, M language from Matlab software. My first steps in this world were in Pascal programming language.
+**Computing experience:**  I usually use Windows but I have worked in Ubuntu. My main programming language is Python and currently starting with Java, JS and Jython. I also have knowledge in SQL databases such as PostgreSQL and PostGIS, M language from Matlab software. My first steps in this world were in Pascal programming language.
 
 **GIS experience as a user:** The software GIS is one of the most used in my career and i’ve worked with ArcMap, QGIS and gvSIG.  ArcMap: High level, QGIS: Medium level and gvSIG: High level.
 
