@@ -10,7 +10,7 @@
 
 **Company 1:** [OSGeo](https://github.com/OSGeo)
 
-**Company 2:** [gvSIG Association](https://github.com/gvSIGAssociation)
+**Company 2:** [gvSIG Web](http://www.gvsig.com/en/home) / [gvSIG Association repository](https://github.com/gvSIGAssociation) 
 
 ## Brief description 
 My project seeks to improve the topology motor of gvSIG Desktop. Also I would like to correct some topology rules and implant three new rules.
