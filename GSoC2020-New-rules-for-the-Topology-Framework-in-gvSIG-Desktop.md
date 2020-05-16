@@ -62,8 +62,9 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 # Timeline
 
 ## Community Bonding,  *May 04, 2020 - May 31, 2020*
-- [ ] gvSIG topology desktop core initial research.
-- [ ] Create and set up repository.
+- [x] 
+- [x] gvSIG topology desktop core initial research.
+- [x] Create and set up repository.
 - [ ] Create a strategy to implement the rules.
 - [x] Familiarize with the mentors.
 
