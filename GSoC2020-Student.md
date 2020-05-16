@@ -7,6 +7,8 @@
 
 **City:** Valencia
 
+**Git
+
 **Webpage:** [Linkedin](https://www.linkedin.com/in/joc-16a1a798)
 
 ## Education
