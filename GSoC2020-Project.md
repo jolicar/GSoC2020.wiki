@@ -6,7 +6,7 @@
 
 **Student:** [José Olivas Carriquí](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-Student)
 
-**Mentors:** N/D
+**Mentors:** Oscar Martinez, Mario Carrera and jjdelcerror
 
 **Company 1:** [OSGeo](https://github.com/OSGeo)
 
