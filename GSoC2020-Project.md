@@ -8,7 +8,9 @@
 
 **Mentors:** N/D
 
-**OSGeo Wiki:** N/D
+**Company 1:** [OSGeo](https://github.com/OSGeo)
+
+**Company 2:** [gvSIG Association](https://github.com/gvSIGAssociation)
 
 ## Brief description 
 My project seeks to improve the topology motor of gvSIG Desktop. Also I would like to correct some topology rules and implant three new rules.
