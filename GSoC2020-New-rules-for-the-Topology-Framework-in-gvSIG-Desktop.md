@@ -62,11 +62,14 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 # Timeline
 
 ## Community Bonding,  *May 04, 2020 - May 31, 2020*
-- [x] 
+- [x] Familiarize with the mentors.
+- [x] Familiarize with the gvSIG community.
+- [x] Help to fixed coding bugs.
+- [x] Create a wiki page for the project.
+- [x] Introduce yourself and your project in SOC mailing list.
 - [x] gvSIG topology desktop core initial research.
 - [x] Create and set up repository.
 - [ ] Create a strategy to implement the rules.
-- [x] Familiarize with the mentors.
 
 ## Coding time,  *June 01, 2020 – August 24, 2020*
 
