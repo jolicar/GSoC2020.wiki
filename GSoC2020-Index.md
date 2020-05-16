@@ -37,3 +37,6 @@
 [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-12,-August-17,-2020-%E2%80%93-August-23,-2020)
 
 # [Student](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-Student)
+### [Basic info](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-Student#basic-info)
+### [Education](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-Student#education)
+### [Programming and GIS](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-Student#programming-and-gis)
