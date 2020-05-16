@@ -7,7 +7,7 @@
 
 **City:** Valencia
 
-**Git
+**Github username:** [jolicar](https://github.com/jolicar)
 
 **Webpage:** [Linkedin](https://www.linkedin.com/in/joc-16a1a798)
 
