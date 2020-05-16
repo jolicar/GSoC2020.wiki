@@ -1,7 +1,10 @@
 # Project Index
 1. [Project Information](#project-information)
+
   1.1 [Basic info](#basic-info)
+
   1.2 [Brief description](#brief-description)
+
   1.3 [State of software BEFORE GSoC](#state-of-software-before-gsoc)
   1.4 [The addition that your project will bring to the software](#the-addition-that-your-project-will-bring-to-the-software)
   1.5 [gvSIG Topology Framework](#gvsig-topology-framework)
