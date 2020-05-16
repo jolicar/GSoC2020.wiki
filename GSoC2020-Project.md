@@ -8,7 +8,7 @@
 
 **Mentors:** Oscar Martinez, Mario Carrera and jjdelcerror
 
-**Company 1:** [OSGeo](https://github.com/OSGeo)
+**Company 1:** [OSGeo Web](https://www.osgeo.org/) / [OSGeo repository](https://github.com/OSGeo)
 
 **Company 2:** [gvSIG Web](http://www.gvsig.com/en/home) / [gvSIG Association repository](https://github.com/gvSIGAssociation) 
 
