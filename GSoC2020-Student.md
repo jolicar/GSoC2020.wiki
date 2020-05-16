@@ -1,3 +1,7 @@
+- [Basic Info](#basic-info)
+- [Education](#education)
+- [Programming and GIS](#programming-and-gis)
+
 ## Basic Info
 **Name:** José
 
