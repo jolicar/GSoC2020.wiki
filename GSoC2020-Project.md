@@ -1,14 +1,11 @@
 # Project Index
-1. [Project Information](#project-information)
-
-  1.1 [Basic info](#basic-info)
-
-  1.2 [Brief description](#brief-description)
-
-  1.3 [State of software BEFORE GSoC](#state-of-software-before-gsoc)
-  1.4 [The addition that your project will bring to the software](#the-addition-that-your-project-will-bring-to-the-software)
-  1.5 [gvSIG Topology Framework](#gvsig-topology-framework)
-    1.5.1 [Topology Rules to develop](#topology-rules-to-develop)
+- [Project Information](#project-information)
+  * [Basic info](#basic-info)
+  * [Brief description](#brief-description)
+  * [State of software BEFORE GSoC](#state-of-software-before-gsoc)
+  * [The addition that your project will bring to the software](#the-addition-that-your-project-will-bring-to-the-software)
+  * [gvSIG Topology Framework](#gvsig-topology-framework)
+    + [Topology Rules to develop](#topology-rules-to-develop)
 - [Timeline](#timeline)
   * [Community Bonding,  *May 04, 2020 - May 31, 2020*](#community-bonding--may-04-2020---may-31-2020)
   * [Coding time,  *June 01, 2020 – August 24, 2020*](#coding-time--june-01-2020--august-24-2020)
