@@ -1,12 +1,12 @@
 # [Project](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-Project)
 
-## [Project information](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-Student)
-### Basic info
-### Brief description 
-### State of software BEFORE GSoC
-### The addition that your project will bring to the software
-### gvSIG Topology Framework
-#### Topology Rules to develop
+## [Project information](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-Project#basic-info)
+### [Basic info](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-Project#basic-info)
+### [Brief description]() 
+### [State of software BEFORE GSoC]()
+### [The addition that your project will bring to the software]()
+### [gvSIG Topology Framework]()
+#### [Topology Rules to develop]()
 
 ##  Timeline
 ###  Community Bonding,  *May 04, 2020 - May 31, 2020*
