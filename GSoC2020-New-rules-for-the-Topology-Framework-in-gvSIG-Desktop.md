@@ -64,7 +64,7 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 ## Community Bonding,  *May 04, 2020 - May 31, 2020*
 - [x] Familiarize with the mentors.
 - [x] Familiarize with the gvSIG community.
-- [x] Help to fixed coding bugs.
+- [x] [Help to fixed coding bugs.](https://redmine.gvsig.net/redmine/projects/gvsig-desktop/activity)
 - [x] Create a wiki page for the project.
 - [x] Introduce yourself and your project in SOC mailing list.
 - [x] gvSIG topology desktop core initial research.
