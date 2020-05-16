@@ -1,6 +1,6 @@
 # [Project](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-Project)
 
-## Project Information
+## Project information
 ### Basic info
 ### Brief description 
 ### State of software BEFORE GSoC
