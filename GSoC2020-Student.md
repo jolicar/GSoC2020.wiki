@@ -4,7 +4,7 @@
 - [Education](#education)
 - [Programming and GIS](#programming-and-gis)
 
-## Basic Info
+# Basic Info
 **Name:** José
 
 **Subname:** Olivas Carriquí
@@ -17,7 +17,7 @@
 
 **Webpage:** [Linkedin](https://www.linkedin.com/in/joc-16a1a798)
 
-## Education
+# Education
 
 **Land Surveying Engineering**
 
@@ -25,7 +25,7 @@
 
 **Master's degree in Geomatics Engineering and Geoinformation**
 
-## Programming and GIS
+# Programming and GIS
 
 **Computing experience:**  I usually use Windows but I have worked in Ubuntu. My main programming language is Python and currently starting with Java, JS and Jython. I also have knowledge in SQL databases such as PostgreSQL and PostGIS, M language from Matlab software. My first steps in this world were in Pascal programming language.
 
