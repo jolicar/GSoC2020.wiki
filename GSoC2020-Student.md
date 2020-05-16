@@ -11,11 +11,11 @@
 
 ## Education
 
-** Land Surveying Engineering**
+**Land Surveying Engineering**
 
-** Degree in Geomatics Engineering and Land Surveying**
+**Degree in Geomatics Engineering and Land Surveying**
 
-** Master's degree in Geomatics Engineering and Geoinformation**
+**Master's degree in Geomatics Engineering and Geoinformation**
 
 ## Programming and GIS
 
