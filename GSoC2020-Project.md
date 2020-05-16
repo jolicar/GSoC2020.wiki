@@ -1,6 +1,6 @@
 # Project Information
 ## Basic info
-**Title:** New rules for the Topology Framework in gvSIG Desktop
+**Title:** [New rules for the Topology Framework in gvSIG Desktop](https://summerofcode.withgoogle.com/projects/#6740612038000640)
 
 **Software:** gvSIG Desktop
 
