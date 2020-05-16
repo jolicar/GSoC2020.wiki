@@ -51,7 +51,7 @@ gvSIG desktop software has some topology rules but after studying these in my in
 My project debug errors and create new functions on the topology tool of gvSIG Desktop. This work will make the software more strong and competitive.
 
 ## gvSIG Topology Framework
-The following link of gvSIG blog shows information about the topology framework and how it works. [gvSIG blog-Topology](https://blog.gvsig.org/2019/02/12/towards-gvsig-2-5-topology/)
+The next link of gvSIG blog shows information about the topology framework and how it works. [gvSIG blog-Topology](https://blog.gvsig.org/2019/02/12/towards-gvsig-2-5-topology/)
 
 ### *Topology Rules to develop*
 - [ ] [TopologyRuleMustBeProperlyInsidePolygonsPoint](https://github.com/jolicar/TopologyRuleMustBeProperlyInsidePolygonsPoint)
