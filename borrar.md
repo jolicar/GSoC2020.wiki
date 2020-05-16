@@ -33,4 +33,4 @@
     + [*Week 12, August 17, 2020 – August 23, 2020*](#-week-12--august-17--2020---august-23--2020-)
       - [TopologyRuleMustCoverEachOtherPolygon (2/2)](#topologyrulemustcovereachotherpolygon--2-2-)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
