@@ -1,6 +1,6 @@
 # Project Index
-1. [Project Information](#project-information)
-  1.1. [Basic info](#basic-info)
+- [1. Project Information](#project-information)
+  * [1.1 Basic info](#basic-info)
   * [Brief description](#brief-description)
   * [State of software BEFORE GSoC](#state-of-software-before-gsoc)
   * [The addition that your project will bring to the software](#the-addition-that-your-project-will-bring-to-the-software)
