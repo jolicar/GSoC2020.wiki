@@ -1,4 +1,4 @@
-# [Project](#Project)
+# [Project](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-Project)
 
 ## Project Information
 ### Basic info
