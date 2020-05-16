@@ -35,7 +35,7 @@
 
 **Company 1:** [OSGeo Web](https://www.osgeo.org/) / [OSGeo repository](https://github.com/OSGeo)
 
-**Company 2:** [gvSIG Web](http://www.gvsig.com/en/home) / [gvSIG Association repository](https://github.com/gvSIGAssociation) 
+**Company 2:** [gvSIG Web](http://www.gvsig.com/en/home) / [gvSIG Association repository](https://github.com/gvSIGAssociation)  / [gvSIG blog](https://blog.gvsig.org/) 
 
 ## Brief description 
 My project seeks to improve the topology motor of gvSIG Desktop. Also I would like to correct some topology rules and implant three new rules.
@@ -51,6 +51,7 @@ gvSIG desktop software has some topology rules but after studying these in my in
 My project debug errors and create new functions on the topology tool of gvSIG Desktop. This work will make the software more strong and competitive.
 
 ## gvSIG Topology Framework
+The following link of gvSIG blog shows information about the topology framework and how it works. [gvSIG blog-Topology](https://blog.gvsig.org/2019/02/12/towards-gvsig-2-5-topology/)
 
 ### *Topology Rules to develop*
 - [ ] [TopologyRuleMustBeProperlyInsidePolygonsPoint](https://github.com/jolicar/TopologyRuleMustBeProperlyInsidePolygonsPoint)
