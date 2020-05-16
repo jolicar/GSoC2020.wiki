@@ -9,7 +9,7 @@
 - [Timeline](#timeline)
   * [Community Bonding,  *May 04, 2020 - May 31, 2020*](#community-bonding----may-04--2020---may-31--2020-)
   * [Coding time,  *June 01, 2020 – August 24, 2020*](#coding-time----june-01--2020---august-24--2020-)
-    + [*Week 1, June 01, 2020 – June 07, 2020*](#-week-1--june-01--2020---june-07--2020-)
+    + [*Week 1, June 01, 2020 – June 07, 2020*](#week-1--june-01--2020---june-07--2020-)
     + [*Week 2, June 08, 2020 – June 14, 2020*](#-week-2--june-08--2020---june-14--2020-)
     + [*Week 3, June 15, 2020 – June 21, 2020*](#-week-3--june-15--2020---june-21--2020-)
     + [*Week 4, June 22, 2020 – June 28, 2020*](#-week-4--june-22--2020---june-28--2020-)
