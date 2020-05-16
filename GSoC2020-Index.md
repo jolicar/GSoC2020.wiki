@@ -36,4 +36,4 @@
 ####  Week 12, August 17, 2020 – August 23, 2020
 [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-12,-August-17,-2020-%E2%80%93-August-23,-2020)
 
-# Student
+# [Student](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-Student)
