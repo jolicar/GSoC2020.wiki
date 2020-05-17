@@ -19,11 +19,11 @@
 
 # Education
 
-**Land Surveying Engineering**
+**Land Surveying Engineering, Universidad de Jaén, Jaén, Spain**
 
-**Degree in Geomatics Engineering and Land Surveying**
+**Degree in Geomatics Engineering and Land Surveying, Universidad Politécnica de Valencia, Valencia, Spain**
 
-**Master's degree in Geomatics Engineering and Geoinformation**
+**Master's degree in Geomatics Engineering and Geoinformation, Universidad Politécnica de Valencia, Valencia, Spain**
 
 # Programming and GIS
 
