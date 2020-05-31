@@ -72,7 +72,7 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 - [x] Introduce yourself and your project in SOC mailing list.
 - [x] gvSIG topology desktop core initial research.
 - [x] Create and set up repository.
-- [ ] Create a strategy to implement the rules.
+- [x] Create a strategy to implement the rules.
 
 ## Coding time,  *June 01, 2020 – August 24, 2020*
 
