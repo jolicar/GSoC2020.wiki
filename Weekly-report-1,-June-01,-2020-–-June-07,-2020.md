@@ -11,6 +11,6 @@
 - Create a weekly report.
 
 **Am I blocked on anything?**
-No
+- No
 
 *NOTE: If you have any question or suggestion do not hesitate to tell me.*
