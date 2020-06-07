@@ -78,9 +78,9 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 
 ### *Week 1, June 01, 2020 – June 07, 2020*
 #### TopologyRuleMustBeProperlyInsidePolygonsPoint (1/2) 
-- [ ] Rule and actions documentation.
-- [ ] Create test plan.
-- [ ] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-1,-June-01,-2020-%E2%80%93-June-07,-2020)
+- [x] [Rule and actions documentation.](https://github.com/jolicar/TopologyRuleMustBeProperlyInsidePolygonsPoint/blob/master/readme.md)
+- [x] [Create test plan.](https://github.com/jolicar/TopologyRuleMustBeProperlyInsidePolygonsPoint/tree/master/testing/cases/TP00_TopologyRules/RU01_MustBeProperlyInsidePolygon)
+- [x] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-1,-June-01,-2020-%E2%80%93-June-07,-2020)
 
 ### *Week 2, June 08, 2020 – June 14, 2020*
 #### TopologyRuleMustBeProperlyInsidePolygonsPoint (2/2)
