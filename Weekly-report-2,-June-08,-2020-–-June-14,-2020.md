@@ -8,7 +8,7 @@
 
 **What do I plan on doing next week?**
 - Create Contains Point rule documentation. 
-- Create a test plan for the rule.
+- Create a test plan for the above rule.
 - Create a weekly report.
 
 **Am I blocked on anything?**
