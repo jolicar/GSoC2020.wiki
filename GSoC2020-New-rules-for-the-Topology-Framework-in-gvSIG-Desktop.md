@@ -56,7 +56,7 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 * The next [link](https://wiki.osgeo.org/wiki/New_rules_for_the_Topology_Framework_in_gvSIG_Desktop_(_GSoC_2020_)) directs you to other topology project of GSoC 2020.
 
 ### *Topology Rules to develop*
-- [ ] [TopologyRuleMustBeProperlyInsidePolygonsPoint](https://github.com/jolicar/TopologyRuleMustBeProperlyInsidePolygonsPoint)
+- [x] [TopologyRuleMustBeProperlyInsidePolygonsPoint](https://github.com/jolicar/TopologyRuleMustBeProperlyInsidePolygonsPoint)
 - [ ] [TopologyRuleContainsPointPolygon](https://github.com/jolicar/TopologyRuleContainsPointPolygon)
 - [ ] TopologyRuleContainsOnePointPolygon
 - [ ] TopologyRuleMustCoverEachOtherPolygon
