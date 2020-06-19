@@ -1,7 +1,7 @@
 # Week 2 report.
 
 **What I have done during this period?**
-- Create TopologyRuleMustBeProperlyInsidePolygonsPoint code.
+- [Create TopologyRuleMustBeProperlyInsidePolygonsPoint code.](https://github.com/jolicar/TopologyRuleMustBeProperlyInsidePolygonsPoint/tree/master/code)
 - Debug the code.
 - Check the rule with her test plan.
 - Create a weekly report.
