@@ -1,8 +1,8 @@
 # Week 3 report.
 
 **What I have done during this period?**
-- Create TopologyRuleContainsPointPolygon test plan.
-- Create a new rule documentation and new fixes actions documentation.
+- [Create TopologyRuleContainsPointPolygon test plan.](https://github.com/jolicar/TopologyRuleContainsPointPolygon/tree/master/testing/cases/TP00_TopologyRules/RU00_ContainsPoint)
+- [Create a new rule documentation and new fixes actions documentation.](https://github.com/jolicar/TopologyRuleContainsPointPolygon/blob/master/readme.md)
 - Create a weekly report.
 
 **What do I plan on doing next week?**
