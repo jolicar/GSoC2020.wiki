@@ -96,10 +96,10 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 
 ### *Week 4, June 22, 2020 – June 28, 2020*
 #### TopologyRuleContainsPointPolygon (2/2)
-- [ ] Code implementation.
+- [x] [Code implementation.](https://github.com/jolicar/TopologyRuleMustBeProperlyInsidePolygonsPoint/tree/master/code)
 - [x] [Create createPoint action.](https://github.com/jolicar/TopologyRuleContainsPointPolygon/blob/master/code/createPointAction.py)
-- [ ] Test and debug the code.
-- [ ] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-4,-June-22,-2020-%E2%80%93-June-28,-2020)
+- [x] Test and debug the code.
+- [x] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-4,-June-22,-2020-%E2%80%93-June-28,-2020)
 
 ### *Week 5, June 29, 2020 – July 05, 2020*
 #### TopologyRuleContainsOnePointPolygon (1/2)
