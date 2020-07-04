@@ -58,7 +58,7 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 ### *Topology Rules to develop*
 - [x] [TopologyRuleMustBeProperlyInsidePolygonsPoint](https://github.com/jolicar/TopologyRuleMustBeProperlyInsidePolygonsPoint)
 - [x] [TopologyRuleContainsPointPolygon](https://github.com/jolicar/TopologyRuleContainsPointPolygon)
-- [x] [TopologyRuleContainsOnePointPolygon](https://github.com/jolicar/TopologyRuleContainsOnePointPolygon)
+- [ ] [TopologyRuleContainsOnePointPolygon](https://github.com/jolicar/TopologyRuleContainsOnePointPolygon)
 - [ ] TopologyRuleMustCoverEachOtherPolygon
 - [ ] UDR (TopologyRuleUserDefinedRule)
 
