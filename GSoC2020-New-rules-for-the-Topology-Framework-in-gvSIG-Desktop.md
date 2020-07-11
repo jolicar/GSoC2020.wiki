@@ -109,10 +109,10 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 
 ### *Week 6, July 06, 2020 – July 12, 2020*
 #### TopologyRuleContainsOnePointPolygon (2/2)
-- [ ] Code implementation.
-- [ ] Create CreateFeature and DeleteFeature actions.
-- [ ] Test and debug the code.
-- [ ] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-6,-July-06,-2020-%E2%80%93-July-12,-2020)
+- [x] Code implementation.
+- [x] Create CreateFeature and DeleteFeature actions.
+- [x] Test and debug the code.
+- [x] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-6,-July-06,-2020-%E2%80%93-July-12,-2020)
 
 ### *Week 7, July 13, 2020 – July 19, 2020*
 #### UDR (TopologyRuleUserDefinedRule) (1/4)
