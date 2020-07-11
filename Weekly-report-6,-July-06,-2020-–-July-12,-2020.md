@@ -14,6 +14,4 @@
 **Are you blocked on anything?**
 - NO
 
-Kind regards.
-
-José Olivas Carriquí
+NOTE: If you have any question or suggestion do not hesitate to tell me.
