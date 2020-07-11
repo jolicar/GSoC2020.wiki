@@ -14,4 +14,4 @@
 **Are you blocked on anything?**
 - NO
 
-NOTE: If you have any question or suggestion do not hesitate to tell me.
+*NOTE: If you have any question or suggestion do not hesitate to tell me.*
