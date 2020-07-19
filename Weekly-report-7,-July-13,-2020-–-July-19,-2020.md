@@ -6,9 +6,8 @@
 - Create a weekly report.
 
 **What do you plan on doing next week?**
-- Create UDR documentation.
-- Create a test plan for the above rule.
-- Create a weekly report.
+- Changes in topology core of gvSIG Desktop. Add new methods; CreateRuleParameters, SetParameters and GetParameters and modify class; TopologyRuleFactory, TopologyRule and CreateRuleDialog. 
+- Weekly report.
 
 **Are you blocked on anything?**
 - NO
