@@ -109,16 +109,16 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 
 ### *Week 6, July 06, 2020 – July 12, 2020*
 #### TopologyRuleContainsOnePointPolygon (2/2)
-- [x] Code implementation.
-- [x] Create CreateFeature and DeleteFeature actions.
+- [x] [Code implementation.](https://github.com/jolicar/TopologyRuleContainsOnePointPolygon/tree/master/code)
+- [x] Create [CreateFeature](https://github.com/jolicar/TopologyRuleContainsOnePointPolygon/blob/master/code/createPointAction.py) and [DeleteFeature](https://github.com/jolicar/TopologyRuleContainsOnePointPolygon/blob/master/code/deletePolygonAction.py) actions.
 - [x] Test and debug the code.
 - [x] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-6,-July-06,-2020-%E2%80%93-July-12,-2020)
 
 ### *Week 7, July 13, 2020 – July 19, 2020*
 #### UDR (TopologyRuleUserDefinedRule) (1/4)
-- [ ] Rule and actions documentation.
-- [ ] Create test plan.
-- [ ] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-7,-July-13,-2020-%E2%80%93-July-19,-2020)
+- [x] [Rule documentation.](https://github.com/jolicar/TopologyRuleUserDefinedRule/blob/master/readme.md)
+- [x] [Create test plan.](https://github.com/jolicar/TopologyRuleUserDefinedRule/tree/master/testing/cases/TP00_TopologyRules/RU03_UserDefinedRule)
+- [x] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-7,-July-13,-2020-%E2%80%93-July-19,-2020)
 
 ### *Week 8, July 20, 2020 – July 26, 2020*
 #### UDR (TopologyRuleUserDefinedRule) (2/4)
