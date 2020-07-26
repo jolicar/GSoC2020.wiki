@@ -9,6 +9,6 @@
 - Weekly report.
 
 **Are you blocked on anything?**
-- NO
+- Yes, I had problems with the development environment of gvSIG on my personal pc. I will catch up next week.
 
 *NOTE: If you have any question or suggestion do not hesitate to tell me.*
