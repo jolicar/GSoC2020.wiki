@@ -122,13 +122,13 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 
 ### *Week 8, July 20, 2020 – July 26, 2020*
 #### UDR (TopologyRuleUserDefinedRule) (2/4)
-- [ ] Changes in topology core of gvSIG Desktop. Add new methods; CreateRuleParameters, SetParameters and GetParameters and modify class; TopologyRuleFactory, TopologyRule and CreateRuleDialog.
-- [ ] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-8,-July-20,-2020-%E2%80%93-July-26,-2020)
+- [x] [Changes in topology core of gvSIG Desktop. Add new methods; CreateRuleParameters, SetParameters and GetParameters and modify class; TopologyRuleFactory, TopologyRule and CreateRuleDialog.](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2067)
+- [x] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-8,-July-20,-2020-%E2%80%93-July-26,-2020)
 
 ### *Week 9, July 27, 2020 – August 02, 2020*
 #### UDR (TopologyRuleUserDefinedRule) (3/4)
-- [ ] Code implementation.
-- [ ] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-9,-July-27,-2020-%E2%80%93-August-02,-2020)
+- [x] [Code implementation.](https://github.com/jolicar/TopologyRuleUserDefinedRule/tree/master/code)
+- [x] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-9,-July-27,-2020-%E2%80%93-August-02,-2020)
 
 ### *Week 10, August 03, 2020 – August 09, 2020*
 #### UDR (TopologyRuleUserDefinedRule) (4/4)
