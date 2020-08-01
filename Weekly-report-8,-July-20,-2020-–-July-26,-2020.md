@@ -1,7 +1,7 @@
 # Week 8 report.
 
 **What did you get done this week?**
-- Changes in topology core of gvSIG Desktop. Add new methods; CreateRuleParameters, SetParameters and GetParameters and modify class; TopologyRuleFactory, TopologyRule and CreateRuleDialog. 
+- [Changes in topology core of gvSIG Desktop. Add new methods; CreateRuleParameters, SetParameters and GetParameters and modify class; TopologyRuleFactory, TopologyRule and CreateRuleDialog.](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2067)
 - Create a weekly report.
 
 **What do you plan on doing next week?**
