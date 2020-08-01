@@ -1,8 +1,8 @@
 # Week 9 report.
 
 **What did you get done this week?**
-- Changes in topology core of gvSIG Desktop. Add new methods; CreateRuleParameters, SetParameters and GetParameters and modify class; TopologyRuleFactory, TopologyRule and CreateRuleDialog. **(Week 8)**
-- UDR code implementation. 
+- [Changes in topology core of gvSIG Desktop. Add new methods; CreateRuleParameters, SetParameters and GetParameters and modify class; TopologyRuleFactory, TopologyRule and CreateRuleDialog. **(Week 8)**](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2067)
+- [UDR code implementation.](https://github.com/jolicar/TopologyRuleUserDefinedRule/tree/master/code)
 - Weekly report.
 
 
