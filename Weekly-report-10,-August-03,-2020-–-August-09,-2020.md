@@ -4,7 +4,7 @@
 - [Create UDR DeleteFeature action.](https://github.com/jolicar/TopologyRuleUserDefinedRule/blob/master/code/deleteFeatureAction.py)
 - Test and debug the code.
 - Weekly report.
-- (ADDITIONAL WORK) New Modifications on topology core of gvSIG Desktop.
+- *(ADDITIONAL WORK)* New Modifications on topology core of gvSIG Desktop.
 
 
 **What do you plan on doing next week?**
