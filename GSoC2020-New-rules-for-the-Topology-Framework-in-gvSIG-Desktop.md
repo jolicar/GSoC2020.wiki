@@ -60,7 +60,7 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 - [x] [TopologyRuleContainsPointPolygon](https://github.com/jolicar/TopologyRuleContainsPointPolygon)
 - [x] [TopologyRuleContainsOnePointPolygon](https://github.com/jolicar/TopologyRuleContainsOnePointPolygon)
 - [ ] TopologyRuleMustCoverEachOtherPolygon
-- [ ] [UDR (TopologyRuleUserDefinedRule)](https://github.com/jolicar/TopologyRuleUserDefinedRule)
+- [x] [UDR (TopologyRuleUserDefinedRule)](https://github.com/jolicar/TopologyRuleUserDefinedRule)
 
 # Timeline
 
@@ -132,9 +132,9 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 
 ### *Week 10, August 03, 2020 – August 09, 2020*
 #### UDR (TopologyRuleUserDefinedRule) (4/4)
-- [ ] Create DeleteFeature action.
+- [x] Create DeleteFeature action.
 - [ ] Test and debug the code.
-- [ ] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-10,-August-03,-2020-%E2%80%93-August-09,-2020)
+- [x] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-10,-August-03,-2020-%E2%80%93-August-09,-2020)
 
 ### *Week 11, August 10, 2020 – August 16, 2020*
 #### TopologyRuleMustCoverEachOtherPolygon (1/2)
