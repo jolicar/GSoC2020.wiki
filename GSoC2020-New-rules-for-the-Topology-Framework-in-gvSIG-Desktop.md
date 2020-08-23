@@ -59,7 +59,7 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 - [x] [TopologyRuleMustBeProperlyInsidePolygonsPoint](https://github.com/jolicar/TopologyRuleMustBeProperlyInsidePolygonsPoint)
 - [x] [TopologyRuleContainsPointPolygon](https://github.com/jolicar/TopologyRuleContainsPointPolygon)
 - [x] [TopologyRuleContainsOnePointPolygon](https://github.com/jolicar/TopologyRuleContainsOnePointPolygon)
-- [ ] TopologyRuleMustCoverEachOtherPolygon
+- [x] [TopologyRuleMustCoverEachOtherPolygon](https://github.com/jolicar/TopologyRuleMustCoverEachOtherPolygon)
 - [x] [UDR (TopologyRuleUserDefinedRule)](https://github.com/jolicar/TopologyRuleUserDefinedRule)
 
 # Timeline
@@ -133,18 +133,18 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 ### *Week 10, August 03, 2020 – August 09, 2020*
 #### UDR (TopologyRuleUserDefinedRule) (4/4)
 - [x] Create DeleteFeature action.
-- [ ] Test and debug the code.
+- [x] Test and debug the code.
 - [x] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-10,-August-03,-2020-%E2%80%93-August-09,-2020)
 
 ### *Week 11, August 10, 2020 – August 16, 2020*
 #### TopologyRuleMustCoverEachOtherPolygon (1/2)
-- [ ] Rule and actions documentation.
-- [ ] Create test plan.
-- [ ] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-11,-August-10,-2020-%E2%80%93-August-16,-2020)
+- [x] Rule and actions documentation.](https://github.com/jolicar/TopologyRuleMustCoverEachOtherPolygon/blob/master/readme.md)
+- [x] [Create test plan.](https://github.com/jolicar/TopologyRuleMustCoverEachOtherPolygon/tree/master/testing/cases/TP00_TopologyRules/RU04_MustCoverEachOther)
+- [x] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-11,-August-10,-2020-%E2%80%93-August-16,-2020)
 
 ### *Week 12, August 17, 2020 – August 23, 2020*
 #### TopologyRuleMustCoverEachOtherPolygon (2/2)
-- [ ] Code implementation.
-- [ ] Create CreateFeature and DeleteFeature actions.
-- [ ] Test and debug the code.
-- [ ] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-12,-August-17,-2020-%E2%80%93-August-23,-2020)
+- [x] [Code implementation.](https://github.com/jolicar/TopologyRuleMustCoverEachOtherPolygon/tree/master/code)
+- [x] Create [CreateFeature](https://github.com/jolicar/TopologyRuleMustCoverEachOtherPolygon/blob/master/code/createPolygonAction.py) and [DeleteFeature](https://github.com/jolicar/TopologyRuleMustCoverEachOtherPolygon/blob/master/code/deletePolygonAction.py) actions.
+- [x] Test and debug the code.
+- [x] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-12,-August-17,-2020-%E2%80%93-August-23,-2020)
