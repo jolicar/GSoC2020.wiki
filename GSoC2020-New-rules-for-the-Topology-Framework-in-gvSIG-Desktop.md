@@ -132,13 +132,13 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 
 ### *Week 10, August 03, 2020 – August 09, 2020*
 #### UDR (TopologyRuleUserDefinedRule) (4/4)
-- [x] Create DeleteFeature action.
+- [x] [Create DeleteFeature action.](https://github.com/jolicar/TopologyRuleUserDefinedRule/blob/master/code/deleteFeatureAction.py)
 - [x] Test and debug the code.
 - [x] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-10,-August-03,-2020-%E2%80%93-August-09,-2020)
 
 ### *Week 11, August 10, 2020 – August 16, 2020*
 #### TopologyRuleMustCoverEachOtherPolygon (1/2)
-- [x] Rule and actions documentation.](https://github.com/jolicar/TopologyRuleMustCoverEachOtherPolygon/blob/master/readme.md)
+- [x] [Rule and actions documentation.](https://github.com/jolicar/TopologyRuleMustCoverEachOtherPolygon/blob/master/readme.md)
 - [x] [Create test plan.](https://github.com/jolicar/TopologyRuleMustCoverEachOtherPolygon/tree/master/testing/cases/TP00_TopologyRules/RU04_MustCoverEachOther)
 - [x] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-11,-August-10,-2020-%E2%80%93-August-16,-2020)
 
