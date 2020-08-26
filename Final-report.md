@@ -32,7 +32,8 @@ The project is complete and the two new main additions are:
 * Five completly functional topology rules with new documentation and operative fixes actions.
 * A new changes on topology core of gvSIG Desktop. This allows additional parameters in some topology rules. This changes can be useful in new rules implementation.[Link 1](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2067) and [Link 2](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2174)
 
-## **5. Future work to this project** The project is complete but it always can be improved. A possible improvement are the creation of new fixed action for these five topology rules. For example, the Subtract fixed action to MustCoverEachOtherPolygon topology rule. This fix action deletes the no overlapping part to wrong features. 
+## **5. Future work to this project** 
+The project is complete but it always can be improved. A possible improvement are the creation of new fixed action for these five topology rules. For example, the Subtract fixed action to MustCoverEachOtherPolygon topology rule. This fix action deletes the no overlapping part to wrong features. 
 
 ## **6. Links**
 
