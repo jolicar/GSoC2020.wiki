@@ -6,6 +6,7 @@
   * [The addition that your project will bring to the software](#the-addition-that-your-project-will-bring-to-the-software)
   * [gvSIG Topology Framework](#gvsig-topology-framework)
     + [Topology Rules to develop](#topology-rules-to-develop)
+
 - [Timeline](#timeline)
   * [Community Bonding,  *May 04, 2020 - May 31, 2020*](#community-bonding--may-04-2020---may-31-2020)
   * [Coding time,  *June 01, 2020 – August 24, 2020*](#coding-time--june-01-2020--august-24-2020)
