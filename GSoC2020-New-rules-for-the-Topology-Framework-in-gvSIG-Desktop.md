@@ -69,6 +69,20 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 - [x] [UDR (TopologyRuleUserDefinedRule)](https://github.com/jolicar/TopologyRuleUserDefinedRule)
 
 ## Final work
+Final Work
+
+As result of project I implemented five topology rules, three new rules and two existing rules with problems. The next links load each rule's repository.
+- [TopologyRuleMustBeProperlyInsidePolygonsPoint](https://github.com/jolicar/TopologyRuleMustBeProperlyInsidePolygonsPoint)
+- [TopologyRuleContainsPointPolygon](https://github.com/jolicar/TopologyRuleContainsPointPolygon)
+- [TopologyRuleContainsOnePointPolygon](https://github.com/jolicar/TopologyRuleContainsOnePointPolygon)
+- [TopologyRuleMustCoverEachOtherPolygon](https://github.com/jolicar/TopologyRuleMustCoverEachOtherPolygon)
+- [UDR (TopologyRuleUserDefinedRule)](https://github.com/jolicar/TopologyRuleUserDefinedRule)
+
+Each repository has the rule's documentation, fixed action's documentation, rule's code, rule's image and rule's test plan.
+
+Also the following links show the changes on topology core of gvSIG Desktop. This changes were made to allow additional parameter in some topology rules like UDR (TopologyRuleUserDefinedRule).
+- [Topology core change link 1](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2067)
+- [Topology core change link 2](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2174)
 
 # Timeline
 
