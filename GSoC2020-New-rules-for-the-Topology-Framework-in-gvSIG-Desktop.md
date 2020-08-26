@@ -66,8 +66,6 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 - [x] [UDR (TopologyRuleUserDefinedRule)](https://github.com/jolicar/TopologyRuleUserDefinedRule)
 
 ## Final work
-Final Work
-
 As result of project I implemented five topology rules, three new rules and two existing rules with problems. The next links load each rule's repository.
 - [TopologyRuleMustBeProperlyInsidePolygonsPoint](https://github.com/jolicar/TopologyRuleMustBeProperlyInsidePolygonsPoint)
 - [TopologyRuleContainsPointPolygon](https://github.com/jolicar/TopologyRuleContainsPointPolygon)
