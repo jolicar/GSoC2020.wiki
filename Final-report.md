@@ -62,3 +62,5 @@ On development gvSIG Desktop had all GUI on his topology project. I just need to
 - [TopologyRuleContainsPointPolygon image](https://github.com/jolicar/TopologyRuleContainsPointPolygon/blob/master/img/TP00RU00_img1.png)
 - [TopologyRuleContainsOnePointPolygon image](https://github.com/jolicar/TopologyRuleContainsOnePointPolygon/blob/master/img/TP00RU02_img1.png)
 - [TopologyRuleMustCoverEachOtherPolygon image](https://github.com/jolicar/TopologyRuleMustCoverEachOtherPolygon/blob/master/img/TP00RU04_img1.png)
+
+*NOTE: All red features are inncorrect and all green features are correct.*
