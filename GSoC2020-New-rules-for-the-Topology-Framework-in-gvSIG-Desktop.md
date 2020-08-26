@@ -76,8 +76,8 @@ As result of project I implemented five topology rules, three new rules and two 
 Each repository has the rule's documentation, fixed action's documentation, rule's code, rule's image and rule's test plan.
 
 Also the following links show the changes on topology core of gvSIG Desktop. This changes were made to allow additional parameter in some topology rules like UDR (TopologyRuleUserDefinedRule).
-- [Topology core change link 1](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2067)
-- [Topology core change link 2](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2174)
+- [Topology core change "Revisión 2067"](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2067)
+- [Topology core change "Revisión 2174"](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2174)
 
 # Timeline
 
