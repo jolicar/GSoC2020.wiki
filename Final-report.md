@@ -1,4 +1,4 @@
-This report is done according to [Google's Guidelines](https://developers.google.com/open-source/gsoc/help/work-product) and OSGeo GSoC Admins recommendations.
+This report is done according to [Google's Guidelines](https://developers.google.com/open-source/gsoc/help/work-product) and [OSGeo GSoC Admins recommendations](https://lists.osgeo.org/pipermail/soc/2020-August/004612.html).
 
 ## **1. Basic info**
 **Title:** [New rules for the Topology Framework in gvSIG Desktop ](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-New-rules-for-the-Topology-Framework-in-gvSIG-Desktop ) 
