@@ -1,7 +1,9 @@
 This report is done according to [Google's Guidelines](https://developers.google.com/open-source/gsoc/help/work-product) and OSGeo GSoC Admins recomendations.
 
 ## **1. Basic info**
-**Title:** [New rules for the Topology Framework in gvSIG Desktop ](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-New-rules-for-the-Topology-Framework-in-gvSIG-Desktop ) **Organization:** [gvSIG](http://www.gvsig.com/en/home) under [OSGeo](https://www.osgeo.org/)
+**Title:** [New rules for the Topology Framework in gvSIG Desktop ](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-New-rules-for-the-Topology-Framework-in-gvSIG-Desktop ) 
+
+**Organization:** [gvSIG](http://www.gvsig.com/en/home) under [OSGeo](https://www.osgeo.org/)
 
 ## **2. Abstract** 
 The project improves the topology core of gvSIG Desktop. In these three months I have implemented five topology rules, three new rules and two existing rules that have some issues.
