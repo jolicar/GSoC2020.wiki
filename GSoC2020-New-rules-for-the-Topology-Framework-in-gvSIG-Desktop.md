@@ -171,5 +171,5 @@ Also the following links show the changes on topology core of gvSIG Desktop. Thi
 - [x] Test and debug the code.
 - [x] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-12,-August-17,-2020-%E2%80%93-August-23,-2020)
 
-## Submit time, *August 24, 2020 - august 31, 2020*
+## Submit time, *August 24, 2020 - August 31, 2020*
 - [x] [Final report.](https://github.com/jolicar/GSoC2020/wiki/Final-report)
