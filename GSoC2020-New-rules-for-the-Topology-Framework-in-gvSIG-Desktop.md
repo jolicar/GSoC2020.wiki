@@ -1,4 +1,4 @@
-[#submit-time--august-24-2020--august-31-2020](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-New-rules-for-the-Topology-Framework-in-gvSIG-Desktop#submit-time-august-24-2020---august-312020)# Project Index
+# Project Index
 - [Project Information](#project-information)
   * [Basic info](#basic-info)
   * [Brief description](#brief-description)
