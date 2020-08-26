@@ -1,11 +1,7 @@
-Hello everyone;
+This report is done according to [Google's Guidelines](https://developers.google.com/open-source/gsoc/help/work-product) and OSGeo GSoC Admins recomendations.
 
-The GSoC2020 period code is finished. Now is time to present the final report of my project. The work during this three months was a great experience and a huge challenge to develop mys skills. I want to say thank you to Google, OSGeo an gvSIG for this opportunity.
-
-This report is done according to Google's Guidelines and OSGeo GSoC Admins recomendations.
-
-1. Title: New rules for the Topology Framework in gvSIG Desktop  
-   Orcanization: gvSIG under OSGeo
+**1. Title:** [New rules for the Topology Framework in gvSIG Desktop ](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-New-rules-for-the-Topology-Framework-in-gvSIG-Desktop )
+   Orcanization: [gvSIG](http://www.gvsig.com/en/home) under [OSGeo](https://www.osgeo.org/)
 
 2. Abstract: The project improves the topology motor of gvSIG Desktop. In these three months I have implemented five topology rules, three new rules and two existing rules with problems.
 
