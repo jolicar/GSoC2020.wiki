@@ -150,4 +150,4 @@ My project debug errors and create new functions on the topology tool of gvSIG D
 - [x] Test and debug the code.
 - [x] [Weekly report.](https://github.com/jolicar/GSoC2020/wiki/Weekly-report-12,-August-17,-2020-%E2%80%93-August-23,-2020)
 
-## Submit time, August 24, 2020 - august 31,2020
+## Submit time, *August 24, 2020 - august 31,2020*
