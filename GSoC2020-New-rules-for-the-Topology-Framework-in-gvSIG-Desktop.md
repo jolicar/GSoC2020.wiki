@@ -21,7 +21,7 @@
     + [*Week 10, August 03, 2020 – August 09, 2020*](#week-10-august-03-2020--august-09-2020)
     + [*Week 11, August 10, 2020 – August 16, 2020*](#week-11-august-10-2020--august-16-2020)
     + [*Week 12, August 17, 2020 – August 23, 2020*](#week-12-august-17-2020--august-23-2020)
-  * [Submit time,  *August 24, 2020 – August 31, 2020*](#submit-time--august-24-2020--august-31-2020)
+  * [Submit time,  *August 24, 2020 – August 31, 2020*](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-New-rules-for-the-Topology-Framework-in-gvSIG-Desktop#submit-time-august-24-2020---august-312020)
 
 # Project Information
 
