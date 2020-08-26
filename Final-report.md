@@ -1,9 +1,9 @@
 This report is done according to [Google's Guidelines](https://developers.google.com/open-source/gsoc/help/work-product) and OSGeo GSoC Admins recomendations.
 
-##**1. Basic info**
+## **1. Basic info**
 **Title:** [New rules for the Topology Framework in gvSIG Desktop ](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-New-rules-for-the-Topology-Framework-in-gvSIG-Desktop ) **Organization:** [gvSIG](http://www.gvsig.com/en/home) under [OSGeo](https://www.osgeo.org/)
 
-##**2. Abstract** 
+## **2. Abstract** 
 The project improves the topology core of gvSIG Desktop. In these three months I have implemented five topology rules, three new rules and two existing rules that have some issues.
 
 The topology rules that I want to modify are [TopologyRuleMustBeProperlyInsidePolygonsPoint](https://github.com/jolicar/TopologyRuleMustBeProperlyInsidePolygonsPoint) and [TopologyRuleContainsPointPolygon](https://github.com/jolicar/TopologyRuleContainsPointPolygon). 
@@ -19,20 +19,20 @@ The new rules to create are [TopologyRuleContainsOnePointPolygon](https://github
 
 I had to create or update the documentation and create a test plan too.
 
-##**3. The state of software BEFORE your GSoC** 
+## **3. The state of software BEFORE your GSoC** 
 GvSIG desktop software has some topology rules but after studying these in my internship at gvSIG Association that I have already completed I detected some errors and important absence of useful topology rules for the users.
 
 On development gvSIG Desktop had all GUI on his topology project. I just need to modify the create rule GUI to allow additional parameters
 
-##**4. The addition (added value).**
+## **4. The addition (added value).**
 The project is complete and the two new main additions are:
 
 * Five completly functional topology rules with new documentation and operative fixes actions.
 * A new changes on topology core of gvSIG Desktop. This allows additional parameters in some topology rules. This changes can be useful in new rules implementation.[Link 1](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2067) and [Link 2](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2174)
 
-##**5. Future work to this project** The project is complete but it always can be improved. A possible improvement are the creation of new fixed action for these five topology rules. For example, the Subtract fixed action to MustCoverEachOtherPolygon topology rule. This fix action deletes the no overlapping part to wrong features. 
+## **5. Future work to this project** The project is complete but it always can be improved. A possible improvement are the creation of new fixed action for these five topology rules. For example, the Subtract fixed action to MustCoverEachOtherPolygon topology rule. This fix action deletes the no overlapping part to wrong features. 
 
-##**6. Links**
+## **6. Links**
 
 *WIKIS*
 - [Project Wiki](https://github.com/jolicar/GSoC2020/wiki/GSoC2020-New-rules-for-the-Topology-Framework-in-gvSIG-Desktop)
@@ -60,7 +60,7 @@ The project is complete and the two new main additions are:
 - [TopologyRuleMustCoverEachOtherPolygon](https://github.com/jolicar/TopologyRuleMustCoverEachOtherPolygon/tree/master/testing/cases/TP00_TopologyRules/RU04_MustCoverEachOther)
 - [UDR (TopologyRuleUserDefinedRule)](https://github.com/jolicar/TopologyRuleUserDefinedRule/tree/master/testing/cases/TP00_TopologyRules/RU03_UserDefinedRule)
 
-##**7. Images**
+## **7. Images**
 
 - [TopologyRuleMustBeProperlyInsidePolygonsPoint image](https://github.com/jolicar/TopologyRuleMustBeProperlyInsidePolygonsPoint/blob/master/img/TP00RU01_img1.png)
 - [TopologyRuleContainsPointPolygon image](https://github.com/jolicar/TopologyRuleContainsPointPolygon/blob/master/img/TP00RU00_img1.png)
