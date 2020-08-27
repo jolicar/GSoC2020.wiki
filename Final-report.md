@@ -17,7 +17,7 @@ The new rules to create are [TopologyRuleContainsOnePointPolygon](https://github
 
 * TopologyRuleContainsOnePointPolygon;  If each polygon has only one point inside, the rule returns True. The point has to fall within the polygon's area, not on the boundary or out of it. 
 * TopologyRuleMustCoverEachOtherPolygon; All dataset 2 polygon areas must cover the dataset 1 polygon area and all dataset 1 polygon areas must cover the dataset 2 polygon area too. The rule returns False when a part of the dataset 1 polygon area or dataset 2 polygon area is not covered or not completely covered.
-* UDR (TopologyRuleUserDefinedRule); This rule allows the user to define a data check expression and another expression to correct it. The dataset features are evaluated for the check expression and it gives a boolean. If the result is False,the feature dont fulfill the rule and it creates a entry in the error report. If the result is True, the feature fulfills the expression. On Inspector de errores del Plan de topologia window we can remove the feature or apply the corrective expression.
+* UDR (TopologyRuleUserDefinedRule); This rule allows the user to define a data check expression and another expression to correct it. The dataset features are evaluated for the check expression and it gives a boolean. If the result is False,the feature dont fulfill the rule and it creates an entry in the error report. If the result is True, the feature fulfills the expression. On Inspector de errores del Plan de topologia window we can remove the feature or apply the corrective expression.
 
 I had to create or update the documentation and create a test plan too.
 
