@@ -10,8 +10,8 @@ The project improves the topology core of gvSIG Desktop. In these three months I
 
 The topology rules that I want to modify are [TopologyRuleMustBeProperlyInsidePolygonsPoint](https://github.com/jolicar/TopologyRuleMustBeProperlyInsidePolygonsPoint) and [TopologyRuleContainsPointPolygon](https://github.com/jolicar/TopologyRuleContainsPointPolygon). 
 
-* TopologyRuleMustBeProperlyInsidePolygonsPoint; The rule evaluates the point situation in or out polygons. This point's rule return True when the points falls within the polygon's area, not on the boundary or out of it.
-* TopologyRuleContainsPointPolygon: If each polygon have at least one point inside, the rule returns True. The points has to fall within the polygon's area, not on the boundary or out of it.
+* TopologyRuleMustBeProperlyInsidePolygonsPoint; The rule evaluates the point situation in or out polygons. This point's rule returns True when the points falls within the polygon's area, not on the boundary or out of it.
+* TopologyRuleContainsPointPolygon: If each polygon has at least one point inside, the rule returns True. The points have to fall within the polygon's area, not on the boundary or out of it.
 
 The new rules to create are [TopologyRuleContainsOnePointPolygon](https://github.com/jolicar/TopologyRuleContainsOnePointPolygon), [TopologyRuleMustCoverEachOtherPolygon](https://github.com/jolicar/TopologyRuleMustCoverEachOtherPolygon) and [UDR (TopologyRuleUserDefinedRule)](https://github.com/jolicar/TopologyRuleUserDefinedRule).
 
