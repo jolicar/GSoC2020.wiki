@@ -80,7 +80,7 @@ Also the following links show the changes on topology core of gvSIG Desktop. Thi
 - [Topology core change "Revisión 2174"](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2174)
 
 You can see in next link the Final report of the project.
-- [Final report]()
+- [Final report](https://github.com/jolicar/GSoC2020/wiki/Final-report)
 
 # Timeline
 
