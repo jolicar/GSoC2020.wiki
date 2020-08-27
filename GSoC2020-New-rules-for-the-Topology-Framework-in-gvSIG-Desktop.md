@@ -79,6 +79,9 @@ Also the following links show the changes on topology core of gvSIG Desktop. Thi
 - [Topology core change "Revisión 2067"](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2067)
 - [Topology core change "Revisión 2174"](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2174)
 
+You can see in next link the Final report of the project.
+- [Final report]()
+
 # Timeline
 
 ## Community Bonding,  *May 04, 2020 - May 31, 2020*
