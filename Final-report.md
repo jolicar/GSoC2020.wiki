@@ -29,7 +29,7 @@ On development gvSIG Desktop had all GUI on his topology project. I just need to
 ## **4. The addition (added value).**
 The project is complete and the two new main additions are:
 
-* Five completly functional topology rules with new documentation and operative fixes actions.
+* Five completely functional topology rules with new documentation and operative fixes actions.
 * A new changes on topology core of gvSIG Desktop. This allows additional parameters in some topology rules. This changes can be useful in new rules implementation. [Revisión 2067](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2067) and [Revisión 2174](http://devel.gvsig.net/redmine/projects/gvsig-projects-pool/repository/revisions/2174)
 
 ## **5. Future work to this project** 
